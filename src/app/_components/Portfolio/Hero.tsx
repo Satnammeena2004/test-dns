@@ -3,6 +3,7 @@ import { BlurFade } from "@/components/ui/blur-fade";
 import { Highlighter } from "@/components/ui/highlighter";
 import { ParticlesDemo } from "../ParticleTheme";
 import { AuroraTextDemo } from "../AuroraDemo";
+import HeroVideo from "./HeroVideo";
 export default function Hero() {
   return (
     <BlurFade>
@@ -12,22 +13,13 @@ export default function Hero() {
         id="home"
       >
         <div className="w-32 h-32 overflow-visible rounded-full my-8">
-          <video
-            width={100}
-            height={100}
-            className="rounded-full object-cover"
-            src={"/flappy-bird.mp4"}
-            autoPlay
-            loop
-            muted
-          />
-        
+          <HeroVideo />
         </div>
         <div className="text-center space-y-6">
           {/* <h1 className="pointer-events-none bg-linear-to-b from-black  to-gray-300/80 bg-clip-text text-center text-4xl sm:text-6xl leading-none font-semibold whitespace-pre-wrap text-transparent dark:from-white from-70% dark:to-slate-900/10 mb-2">
             Hi I&#39;m <span>Satnam</span>
           </h1> */}
-          <AuroraTextDemo/>
+          <AuroraTextDemo />
           <p className="sm:text-xl px-2  text-gray-600 dark:text-gray-500 max-w-2xl mx-auto">
             Full-stack developer passionate about creating beautiful, functional
             web experiences

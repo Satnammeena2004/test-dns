@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Arima } from "next/font/google";
+import { Geist, Geist_Mono, Arima, Rochester } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "./_components/Theme-Provider";
 import { DockDemo } from "./_components/Dock";
@@ -12,6 +12,11 @@ export const geistSans = Geist({
 const arima = Arima({
   variable: "--font-arima-sans",
   subsets: ["latin"],
+});
+const rochester = Rochester({
+  variable: "--font-rochester",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 const geistMono = Geist_Mono({
@@ -67,7 +72,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${arima.variable} min-h-screen relative `}
+        className={`${geistSans.variable} ${geistMono.variable} ${rochester.variable} min-h-screen relative `}
       >
         <ThemeProvider
           attribute="class"

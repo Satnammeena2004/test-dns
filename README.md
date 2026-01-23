@@ -1,7 +1,7 @@
 <!-- ================= HERO ================= -->
 <div align="center" style="font-family: Roboto, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
 
-<img src="https://dinopixel.com/preload/0922/Flappy-Bird-.png" alt="Portfolio Preview" width="900"/>
+<img src="https://dinopixel.com/preload/0922/Flappy-Bird-.png" alt="Portfolio Preview" width="100"/>
 
 <h1 style="font-weight:700; margin-top:20px;">
   Hi. I'm <span style="color:#3b82f6;">Satnam</span>

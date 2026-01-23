@@ -3,6 +3,12 @@
 
 @custom-variant dark (&:is(.dark *));
 
+
+
+.rochester-font {
+  font-family: var(--font-rochester), cursive;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
