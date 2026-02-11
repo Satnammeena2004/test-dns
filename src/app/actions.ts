@@ -1,6 +1,5 @@
 "use server";
 
-import { generateEmailTemplate } from "@/lib/emailTemplate";
 import { State } from "./_components/SendMail";
 import { Resend } from "resend";
 

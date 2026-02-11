@@ -15,7 +15,7 @@ import {
 import { Dock, DockIcon } from "@/components/ui/dock";
 export type IconProps = React.HTMLAttributes<SVGElement>;
 
-import { CalendarIcon, HomeIcon, MailIcon, Moon, Sun } from "lucide-react";
+import { CalendarIcon, HomeIcon, MailIcon, Moon, Sun,FileUser } from "lucide-react";
 import { useTheme } from "next-themes";
 const Icons = {
   calendar: (props: IconProps) => <CalendarIcon {...props} />,
@@ -85,6 +85,11 @@ const DATA = {
         url: "#",
         icon: Moon,
       },
+      Resume:{
+        name:"Resume",
+        url:"/resume.pdf",
+        icon: FileUser,
+      }
     },
   },
 };

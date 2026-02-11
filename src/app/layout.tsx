@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Arima, Rochester } from "next/font/google";
+import { Geist, Geist_Mono, Rochester } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "./_components/Theme-Provider";
 import { DockDemo } from "./_components/Dock";
@@ -7,10 +7,6 @@ import { StructuredData } from "./seo/structured-data";
 
 export const geistSans = Geist({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-const arima = Arima({
-  variable: "--font-arima-sans",
   subsets: ["latin"],
 });
 const rochester = Rochester({
@@ -49,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Satnam Portfolio",
     images: [
       {
-        url: process.env.NEXT_PUBLIC_SITE_URL + "/stnam1.jpg", // optional preview image
+        url: process.env.NEXT_PUBLIC_SITE_URL + "/stnm.png", // optional preview image
         width: 1200,
         height: 630,
         alt: "Satnam - Full Stack Developer",
