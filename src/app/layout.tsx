@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Arima } from "next/font/google";
+import { Geist, Geist_Mono, Rochester } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "./_components/Theme-Provider";
 import { DockDemo } from "./_components/Dock";
@@ -9,9 +9,10 @@ export const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
-const arima = Arima({
-  variable: "--font-arima-sans",
+const rochester = Rochester({
+  variable: "--font-rochester",
   subsets: ["latin"],
+  weight: "400",
 });
 
 const geistMono = Geist_Mono({
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Satnam Portfolio",
     images: [
       {
-        url: process.env.NEXT_PUBLIC_SITE_URL + "/stnam1.jpg", // optional preview image
+        url: process.env.NEXT_PUBLIC_SITE_URL + "/stnm.png", // optional preview image
         width: 1200,
         height: 630,
         alt: "Satnam - Full Stack Developer",
@@ -67,7 +68,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${arima.variable} min-h-screen relative `}
+        className={`${geistSans.variable} ${geistMono.variable} ${rochester.variable} min-h-screen relative `}
       >
         <ThemeProvider
           attribute="class"

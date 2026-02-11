@@ -6,19 +6,19 @@ import { SkillsData } from "./types";
 
 
 export const education_data = [
-    {
-        logoUrl: "/uok.gif",
-        title: "University of Kota",
-        degree: "Master Of Computer Application (MCA)",
-        period: "Present"
+    // {
+    //     logoUrl: "/uok.gif",
+    //     title: "University of Kota",
+    //     degree: "Master Of Computer Application (MCA)",
+    //     period: "Present"
 
-    },
+    // },
     {
         logoUrl: "/mb.png",
         title: "Maa Bharti PG College",
         degree: "Bachelor of Computer Applications (BCA)",
-        period: "2022 - 2025",
-        percentage: "84%"
+        period: "May 2022 - July 2025",
+        percentage: "8.4 CGPA"
     },
 ]
 
