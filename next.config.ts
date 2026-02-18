@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "**",
+        hostname: process.env.CLOUDFRONT_URL?.split("://")[1] || "**",
       },
     ],
   },

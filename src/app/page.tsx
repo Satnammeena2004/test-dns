@@ -25,7 +25,6 @@ export default function Home() {
         <Section subHeading="Get In Touch" className="overflow-hidden">
           <GetInTouch />
         </Section>
-        
       </main>
       <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
         <Section className="">
@@ -36,7 +35,7 @@ export default function Home() {
               width={200}
               height={200}
               className="rounded-full object-cover "
-              src={"/stnm.png"}
+              src={process.env.CLOUDFRONT_URL + "/stnm.png"}
               alt="my image"
             />
           </div>

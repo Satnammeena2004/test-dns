@@ -34,18 +34,18 @@ export const metadata: Metadata = {
     "React Developer",
   ],
   alternates: {
-    canonical: process.env.NEXT_PUBLIC_SITE_URL,
+    canonical: process.env.CLOUDFRONT_URL,
   },
   authors: [{ name: "Satnam" }],
   openGraph: {
     title: "Satnam | Full-Stack Developer",
     description:
       "Full-stack developer passionate about creating beautiful, functional web experiences.",
-    url: process.env.NEXT_PUBLIC_SITE_URL, // change this to your real domain
+    url: process.env.CLOUDFRONT_URL, // change this to your real domain
     siteName: "Satnam Portfolio",
     images: [
       {
-        url: process.env.NEXT_PUBLIC_SITE_URL + "/stnm.png", // optional preview image
+        url: process.env.CLOUDFRONT_URL + "/stnm.png", // optional preview image
         width: 1200,
         height: 630,
         alt: "Satnam - Full Stack Developer",

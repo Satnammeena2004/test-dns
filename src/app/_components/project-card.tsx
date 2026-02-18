@@ -27,12 +27,12 @@ export function ProjectCard({
     <Card
       className={cn(
         "flex gap-1  p-3 flex-col overflow-hidden border hover:shadow-lg transition-all duration-300 ease-out h-full",
-        className
+        className,
       )}
     >
       {image && (
         <Image
-          src={image}
+          src={process.env.CLOUDFRONT_URL + image}
           alt={title}
           width={500}
           height={500}

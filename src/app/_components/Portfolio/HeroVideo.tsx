@@ -15,7 +15,7 @@ const HeroVideo = () => {
       width={100}
       height={100}
       className="rounded-full object-cover"
-      src={"/flappy-bird.mp4"}
+      src={process.env.CLOUDFRONT_URL + "/flappy-bird.mp4"}
       autoPlay
       loop
       muted

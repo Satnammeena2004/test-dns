@@ -15,8 +15,16 @@ import {
 import { Dock, DockIcon } from "@/components/ui/dock";
 export type IconProps = React.HTMLAttributes<SVGElement>;
 
-import { CalendarIcon, HomeIcon, MailIcon, Moon, Sun,FileUser } from "lucide-react";
+import {
+  CalendarIcon,
+  HomeIcon,
+  MailIcon,
+  Moon,
+  Sun,
+  FileUser,
+} from "lucide-react";
 import { useTheme } from "next-themes";
+import { getCDNUrl } from "@/lib/data";
 const Icons = {
   calendar: (props: IconProps) => <CalendarIcon {...props} />,
   email: (props: IconProps) => <MailIcon {...props} />,
@@ -85,11 +93,11 @@ const DATA = {
         url: "#",
         icon: Moon,
       },
-      Resume:{
-        name:"Resume",
-        url:"/resume.pdf",
+      Resume: {
+        name: "Resume",
+        url: process.env.CLOUDFRONT_URL ? process.env.CLOUDFRONT_URL + "/resume.pdf" : "/resume.pdf",
         icon: FileUser,
-      }
+      },
     },
   },
 };
@@ -123,7 +131,7 @@ export function DockDemo() {
                     aria-label={item.label}
                     className={cn(
                       buttonVariants({ variant: "ghost", size: "icon" }),
-                      "size-12 rounded-full"
+                      "size-12 rounded-full",
                     )}
                   >
                     <item.icon className="size-4" />
@@ -146,7 +154,7 @@ export function DockDemo() {
                       aria-label={social.name}
                       className={cn(
                         buttonVariants({ variant: "ghost", size: "icon" }),
-                        "size-12 rounded-full"
+                        "size-12 rounded-full",
                       )}
                     >
                       <social.icon className="size-4" />
@@ -155,7 +163,7 @@ export function DockDemo() {
                     <button
                       className={cn(
                         buttonVariants({ variant: "ghost", size: "icon" }),
-                        "size-12 rounded-full"
+                        "size-12 rounded-full",
                       )}
                     >
                       {theme === "dark" ? (

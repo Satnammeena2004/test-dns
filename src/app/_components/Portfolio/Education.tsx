@@ -23,7 +23,7 @@ export const EducationCard = ({
       <div className=" ml-4 items-center flex  group w-full">
         <div>
           <Avatar className="border size-12  bg-muted-background dark:bg-foreground">
-            <AvatarImage src={logoUrl} alt={title} className="object-contain" />
+            <AvatarImage src={process.env.CLOUDFRONT_URL+logoUrl} alt={title} className="object-contain" />
             <AvatarFallback>{title[0]}</AvatarFallback>
           </Avatar>
         </div>
